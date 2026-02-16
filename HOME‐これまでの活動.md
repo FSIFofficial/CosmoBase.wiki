@@ -1,5 +1,5 @@
 
-[/app/page.tsx](/app/page.tsx)
+[/app/page.tsx](https://github.com/FSIFofficial/CosmoBase/blob/main/app/page.tsx)
 
 18-23行目
 ```ruby:page.tsx
